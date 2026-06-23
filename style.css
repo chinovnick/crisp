@@ -343,7 +343,7 @@
 .contact_tab {
     position: fixed;
     right: 0;
-    top: 20git init%;
+    top: 20%;
     transform: translateY(-50%) rotate(-90deg);
     transform-origin: right bottom;
     background-color: #000;
